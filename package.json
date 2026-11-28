@@ -1,0 +1,20 @@
+{
+  "name": "@hexlet/code",
+  "version": "1.0.0",
+  "description": "Brain Games",
+  "homepage": "https://github.com/Grigoriy2700/frontend-project-46#readme",
+  "bugs": {
+    "url": "https://github.com/Grigoriy2700/frontend-project-46/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Grigoriy2700/frontend-project-46.git"
+  },
+  "license": "ISC",
+  "author": "Grigory Kuznetsov",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

@@ -1,4 +1,6 @@
+#!/usr/bin/env node
 import { parseArgs } from 'node:util';
+import parseFile from "../src/parsers.js";
 
 const helpText = `Usage: gendiff [options] <filepath1> <filepath2>
 
@@ -24,7 +26,7 @@ const options = {
     },
 };
 
-const { values } = parseArgs({
+const { values, positionals } = parseArgs({
     options,
     allowPositionals: true,
 });
@@ -33,3 +35,20 @@ if (values.help) {
     console.log(helpText);
     process.exit(0);
 }
+
+if (values.version) {
+    console.log('1.0.0');
+    process.exit(0);
+}
+
+const [filepath1, filepath2] = positionals;
+
+if (!filepath1 || !filepath2) {
+    console.log(helpText);
+    process.exit(1);
+}
+
+const data1 = parseFile(filepath1);
+const data2 = parseFile(filepath2);
+
+console.log(data1, data2);

@@ -5,11 +5,14 @@ import genDiff from '../src/index.js';
 
 const getFixturePath = (filename) => path.join(import.meta.dirname, '..', '__fixtures__', filename);
 
-const readFixture = (filename) => fs.readFileSync(getFixturePath(filename), 'utf-8').trim();
+const readFixture = (filename) => fs.readFileSync(getFixturePath(filename), 'utf-8').replaceAll('\r\n', '\n').trim();
 
-test('genDiff compares flat JSON files', () => {
-    const filepath1 = getFixturePath('file1.json');
-    const filepath2 = getFixturePath('file2.json');
+test.each([
+    ['file1.json', 'file2.json'],
+    ['file1.yml', 'file2.yaml'],
+])('genDiff compares flat %s and %s', (file1, file2) => {
+    const filepath1 = getFixturePath(file1);
+    const filepath2 = getFixturePath(file2);
     const expected = readFixture('expected_flat.txt');
 
     expect(genDiff(filepath1, filepath2)).toBe(expected);

@@ -1,6 +1,7 @@
 # Вычислитель отличий (JS)
 
 [![hexlet-check](https://github.com/Grigoriy2700/frontend-project-46/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/Grigoriy2700/frontend-project-46/actions)
+[![Node.js CI](https://github.com)](https://github.com)
 
 Узнаете, как создавать cli приложения, парсить и форматировать данные в json, yaml. Научитесь проектировать архитектуру приложений. А также писать unit-тесты.
 
@@ -39,4 +40,4 @@ cd frontend-project-46
 
 ### демонстрация работы 
 
-[![asciicast](https://asciinema.org)](https://asciinema.org/connect/68bf8657-1d88-49dc-ad55-df27d91d3824)
+[![asciicast](https://asciinema.org)](https://asciinema.org/a/qAruxnP4kT5SRYm7)

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import { parseArgs } from 'node:util';
-import parseFile from "../src/parsers.js";
+import genDiff from '../src/index.js';
 
 const helpText = `Usage: gendiff [options] <filepath1> <filepath2>
 
@@ -48,7 +48,4 @@ if (!filepath1 || !filepath2) {
     process.exit(1);
 }
 
-const data1 = parseFile(filepath1);
-const data2 = parseFile(filepath2);
-
-console.log(data1, data2);
+console.log(genDiff(filepath1, filepath2));

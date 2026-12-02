@@ -9,6 +9,7 @@ const readFixture = (filename) => fs.readFileSync(getFixturePath(filename), 'utf
 
 const expectedStylish = readFixture('expected_stylish.txt');
 const expectedPlain = readFixture('expected_plain.txt');
+const expectedJson = readFixture('expected_json.txt');
 
 test.each([
     ['file1.json', 'file2.json'],
@@ -20,4 +21,6 @@ test.each([
     expect(genDiff(filepath1, filepath2)).toBe(expectedStylish);
     expect(genDiff(filepath1, filepath2, 'stylish')).toBe(expectedStylish);
     expect(genDiff(filepath1, filepath2, 'plain')).toBe(expectedPlain);
+    expect(genDiff(filepath1, filepath2, 'json')).toBe(expectedJson);
+    expect(() => JSON.parse(genDiff(filepath1, filepath2, 'json'))).not.toThrow();
 });

@@ -53,3 +53,7 @@ cd frontend-project-46
 ### добавлена возможность вывода формата plain (плоский текстовый)
 
 [![asciicast](https://asciinema.org)](https://asciinema.org/a/Vd5goU0pdti12MCu)
+
+### добавленна озможность вывода json
+
+[![asciicast](https://asciinema.org)](https://asciinema.org/a/RZnKo8c9vTs1y3x6)

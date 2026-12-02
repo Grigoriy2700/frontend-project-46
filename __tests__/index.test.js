@@ -10,10 +10,11 @@ const readFixture = (filename) => fs.readFileSync(getFixturePath(filename), 'utf
 test.each([
     ['file1.json', 'file2.json'],
     ['file1.yml', 'file2.yaml'],
-])('genDiff compares flat %s and %s', (file1, file2) => {
+])('genDiff stylish format (%s, %s)', (file1, file2) => {
     const filepath1 = getFixturePath(file1);
     const filepath2 = getFixturePath(file2);
-    const expected = readFixture('expected_flat.txt');
+    const expected = readFixture('expected_stylish.txt');
 
     expect(genDiff(filepath1, filepath2)).toBe(expected);
+    expect(genDiff(filepath1, filepath2, 'stylish')).toBe(expected);
 });

@@ -45,3 +45,7 @@ cd frontend-project-46
 ### Демонстрация работы "Add YAML support"
 
 [![asciicast](https://asciinema.org)](https://asciinema.org/a/IMWbVVNPEfYiUvEJ)
+
+### демонстрация работы рекурсивного сравнения 
+
+[![asciicast](https://asciinema.org)](https://asciinema.org/a/yxNKApxxacQbNKeG)

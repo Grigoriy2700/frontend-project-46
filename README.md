@@ -46,6 +46,10 @@ cd frontend-project-46
 
 [![asciicast](https://asciinema.org)](https://asciinema.org/a/IMWbVVNPEfYiUvEJ)
 
-### демонстрация работы рекурсивного сравнения 
+### демонстрация работы рекурсивного сравнения (древовидный формат вывода )
 
 [![asciicast](https://asciinema.org)](https://asciinema.org/a/yxNKApxxacQbNKeG)
+
+### добавлена возможность вывода формата plain (плоский текстовый)
+
+[![asciicast](https://asciinema.org)](https://asciinema.org/a/Vd5goU0pdti12MCu)
